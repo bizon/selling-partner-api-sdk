@@ -23,7 +23,9 @@ jobs:
         id: version
         run: |
           current=$(jq -er '."generator-cli".version' openapitools.json)
-          latest=$(curl -sSf --max-time 30 "$METADATA_URL" | sed -n 's:.*<release>\(.*\)</release>.*:\1:p')
+          # Maven Central rate-limits shared runner IPs with 429s; --retry
+          # backs off on those and honors their Retry-After.
+          latest=$(curl -sSf --max-time 30 --retry 5 --retry-max-time 300 "$METADATA_URL" | sed -n 's:.*<release>\(.*\)</release>.*:\1:p')
 
           if [ -z "$latest" ]; then
             echo "Could not determine the latest version from $METADATA_URL" >&2

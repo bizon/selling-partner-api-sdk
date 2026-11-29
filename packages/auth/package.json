@@ -43,7 +43,7 @@
     "@sp-api-sdk/jest": "workspace:*",
     "@sp-api-sdk/typescript-config": "workspace:*",
     "nock": "^15.0.6",
-    "type-fest": "^5.10.0"
+    "type-fest": "^6.0.3"
   },
   "repository": {
     "type": "git",

@@ -88,7 +88,7 @@ pnpm codegen schemas      # generate schemas only
 
 - **Dual output**: all packages are built with [`tsdown`](https://tsdown.dev/) and emit ESM (`dist/index.js`) + CJS (`dist/index.cjs`) with type declarations (`dist/index.d.ts` and `dist/index.d.cts`) — shared tsdown config lives in `internal/typescript-config/tsdown.config.ts` and is re-exported by each package's `tsdown.config.ts`
 - **Package runner**: use `pnpx` instead of `npx`
-- **Node version**: 24 (see `.node-version`)
+- **Node version**: 26 (see `.node-version`)
 - **TypeScript configs**: shared via `@sp-api-sdk/typescript-config` in `internal/typescript-config/`
 - **Jest configs**: shared via `@sp-api-sdk/jest` in `internal/jest/`
 - **Client pattern**: each client exports a class extending the generated API class, wrapping `createAxiosInstance()` from `@sp-api-sdk/common` with per-endpoint rate limits

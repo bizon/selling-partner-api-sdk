@@ -10,7 +10,7 @@ export async function runCommand(command: string, {quiet = false}: RunCommandOpt
   }
 
   return new Promise<{stdout: string; stderr: string}>((resolve, reject) => {
-    childProcess.exec(command, (error, stdout, stderr) => {
+    childProcess.exec(command, (error: Error | null, stdout, stderr) => {
       if (error) {
         reject(error)
         return

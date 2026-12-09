@@ -31,7 +31,7 @@ import type { PreviewLineItem } from './preview-line-item.js';
  */
 export interface GetOrderPreviewRequest {
     /**
-     * The sales channel for the fulfillment request.
+     * The sales channel for the fulfillment request. This value is required if the channel has compliance requirements for accepted carriers or carrier dispatch speed. Supported channels include the following: `TIKTOK`, `WALMART`, `TEMU`, `EBAY`, `SHEIN`, `ETSY`, `MACYS`, `LOWES`, `NORDSTROM`, `BESTBUY`, `BLOOMINGDALES`, `NEWEGG`, `ALIEXPRESS`, `SHOPIFY`. Other values are also accepted without special characters and are available for speed performance tracking in Seller Central or the ASCS console.
      */
     'channel'?: string;
     'fulfillmentConfiguration'?: PreviewFulfillmentConfiguration;

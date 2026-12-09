@@ -42,7 +42,7 @@
     "@jest/globals": "^30.5.2",
     "@sp-api-sdk/jest": "workspace:*",
     "@sp-api-sdk/typescript-config": "workspace:*",
-    "nock": "^15.0.6",
+    "nock": "^15.0.7",
     "type-fest": "^6.0.3"
   },
   "repository": {

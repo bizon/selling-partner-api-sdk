@@ -66,6 +66,10 @@ export {
   listingsItemStatusChangeNotification,
   type ListingsItemStatusChangeNotification,
 } from './listings-item-status-change-notification.js'
+export {
+  listingsItemSubmissionStatusChangedNotification,
+  type ListingsItemSubmissionStatusChangedNotification,
+} from './listings-item-submission-status-changed-notification.js'
 export {orderChangeNotification, type OrderChangeNotification} from './order-change-notification.js'
 export {
   pricingHealthNotification,

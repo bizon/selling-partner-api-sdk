@@ -54,7 +54,7 @@ const report = (await getVendorInventoryReportData()) as Reports.VendorInventory
 - `listingsFeedProcessingReportSchemaV2` / `ListingsFeedProcessingReportSchemaV2`
 - `listingsFeedSchemaV2` / `ListingsFeedSchemaV2`
 
-### Notifications (26 schemas)
+### Notifications (27 schemas)
 
 - `anyOfferChangedNotification` / `AnyOfferChangedNotification`
 - `b2bAnyOfferChangedNotification` / `B2bAnyOfferChangedNotification`
@@ -73,6 +73,7 @@ const report = (await getVendorInventoryReportData()) as Reports.VendorInventory
 - `listingsItemIssuesChangeNotification20231213` / `ListingsItemIssuesChangeNotification20231213`
 - `listingsItemMfnQuantityChange` / `ListingsItemMfnQuantityChange`
 - `listingsItemStatusChangeNotification` / `ListingsItemStatusChangeNotification`
+- `listingsItemSubmissionStatusChangedNotification` / `ListingsItemSubmissionStatusChangedNotification`
 - `orderChangeNotification` / `OrderChangeNotification`
 - `pricingHealthNotification` / `PricingHealthNotification`
 - `productTypeDefinitionsChangeNotification` / `ProductTypeDefinitionsChangeNotification`

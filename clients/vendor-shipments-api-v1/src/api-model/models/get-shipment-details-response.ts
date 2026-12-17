@@ -18,7 +18,7 @@
 import type { ShipmentDetails } from './shipment-details.js';
 
 /**
- * The response schema for the GetShipmentDetails operation.
+ * The errors response schema for the `GetShipmentDetails` operation.
  */
 export interface GetShipmentDetailsResponse {
     'payload'?: ShipmentDetails;

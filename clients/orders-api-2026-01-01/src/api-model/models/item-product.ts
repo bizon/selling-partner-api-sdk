@@ -21,6 +21,9 @@ import type { ItemCondition } from './item-condition.js';
 import type { ItemCustomization } from './item-customization.js';
 // May contain unused imports in some cases
 // @ts-ignore
+import type { ItemIdentifier } from './item-identifier.js';
+// May contain unused imports in some cases
+// @ts-ignore
 import type { ItemPrice } from './item-price.js';
 
 /**
@@ -39,6 +42,14 @@ export interface ItemProduct {
      * The seller SKU of a product (catalog item). This is a unique number assigned by the seller when listing an item.
      */
     'sellerSku'?: string;
+    /**
+     * The tariff classification for the product offer when the order was placed, in the nomenclature the order\'s marketplace uses: the World Customs Organization\'s Harmonized System (HS) or a country-specific extension of it, such as the US Harmonized Tariff Schedule (HTS) or Turkiye\'s GTIP. For example, 8518210000.
+     */
+    'harmonizedSystemCode'?: string;
+    /**
+     * The country in which the product was manufactured or produced, captured from the product offer when the order was placed. An ISO 3166-1 alpha-2 country code. For example, CN.
+     */
+    'countryOfOrigin'?: string;
     'condition'?: ItemCondition;
     'price'?: ItemPrice;
     /**
@@ -46,5 +57,9 @@ export interface ItemProduct {
      */
     'serialNumbers'?: Array<string>;
     'customization'?: ItemCustomization;
+    /**
+     * Additional identifiers associated with this product.
+     */
+    'itemIdentifiers'?: Array<ItemIdentifier>;
 }
 

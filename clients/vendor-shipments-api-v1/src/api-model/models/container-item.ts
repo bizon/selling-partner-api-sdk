@@ -25,7 +25,7 @@ import type { ItemQuantity } from './item-quantity.js';
  */
 export interface ContainerItem {
     /**
-     * The reference number for the item. Please provide the itemSequenceNumber from the \'items\' segment to refer to that item\'s details here.
+     * The reference number for the item. Provide the `itemSequenceNumber` from the \'items\' segment to refer to that item\'s details here.
      */
     'itemReference': string;
     'shippedQuantity': ItemQuantity;

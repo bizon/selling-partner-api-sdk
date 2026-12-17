@@ -32,11 +32,11 @@ export interface ShipmentInformation {
     'shipToParty'?: PartyIdentification;
     'shipFromParty'?: PartyIdentification;
     /**
-     * Vendor Warehouse ID from where the shipment is scheduled to be picked up by buyer / Carrier.
+     * Vendor warehouse ID from which the shipment is scheduled to be picked up by the buyer or carrier.
      */
     'warehouseId'?: string;
     /**
-     * Unique Id with  which  the shipment can be tracked for Small Parcels.
+     * Unique Id with which the shipment can be tracked for Small Parcels.
      */
     'masterTrackingId'?: string;
     /**

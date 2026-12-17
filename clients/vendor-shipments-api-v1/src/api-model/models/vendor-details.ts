@@ -18,12 +18,12 @@
 import type { PartyIdentification } from './party-identification.js';
 
 /**
- * Vendor Details as part of Label response.
+ * Vendor details included in the label response.
  */
 export interface VendorDetails {
     'sellingParty'?: PartyIdentification;
     /**
-     * Unique vendor shipment id which is not used in last 365 days
+     * Unique vendor shipment ID that has not been used in the last 365 days.
      */
     'vendorShipmentIdentifier'?: string;
 }

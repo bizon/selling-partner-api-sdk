@@ -39,7 +39,7 @@ export interface ReturnItem {
     /**
      * The return reason code assigned to the return item by the seller.
      */
-    'sellerReturnReasonCode': string;
+    'sellerReturnReasonCode'?: string;
     /**
      * An optional comment about the return item.
      */

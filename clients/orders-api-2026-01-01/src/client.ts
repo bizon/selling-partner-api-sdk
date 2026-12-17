@@ -15,6 +15,12 @@ export const clientRateLimits: RateLimit[] = [
     rate: 0.5,
     burst: 30,
   },
+  {
+    method: 'put',
+    urlRegex: /^\/orders\/2026\u{2D}01\u{2D}01\/orders\/[^\/]*\/cancellation$/v,
+    rate: 1,
+    burst: 5,
+  },
 ]
 
 export class OrdersApiClient extends OrdersApi {

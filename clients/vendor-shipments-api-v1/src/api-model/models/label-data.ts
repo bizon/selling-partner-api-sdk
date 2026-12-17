@@ -15,7 +15,7 @@
 
 
 /**
- * Label details as part of the transport label response
+ * Label details included in the transport label response.
  */
 export interface LabelData {
     /**

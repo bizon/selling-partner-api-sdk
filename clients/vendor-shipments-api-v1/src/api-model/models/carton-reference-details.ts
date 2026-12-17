@@ -23,7 +23,7 @@ export interface CartonReferenceDetails {
      */
     'cartonCount'?: number;
     /**
-     * Array of reference numbers for the carton that are part of this pallet/shipment. Please provide the cartonSequenceNumber from the \'cartons\' segment to refer to that carton\'s details here.
+     * Array of reference numbers for the cartons that are part of this pallet or shipment. Provide the `cartonSequenceNumber` from the \'cartons\' segment to refer to that carton\'s details here.
      */
     'cartonReferenceNumbers': Array<string>;
 }

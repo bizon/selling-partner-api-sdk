@@ -18,7 +18,7 @@
 import type { TransportationLabels } from './transportation-labels.js';
 
 /**
- * The response schema for the GetShipmentLabels operation.
+ * The errors response schema for the `GetShipmentLabels` operation.
  */
 export interface GetShipmentLabels {
     'payload'?: TransportationLabels;

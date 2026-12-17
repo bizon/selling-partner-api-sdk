@@ -18,7 +18,7 @@
 import type { ShipmentConfirmation } from './shipment-confirmation.js';
 
 /**
- * The request schema for the SubmitShipmentConfirmations operation.
+ * The request schema for the `SubmitShipmentConfirmations` operation.
  */
 export interface SubmitShipmentConfirmationsRequest {
     /**

@@ -40,6 +40,12 @@ import type { ItemTax } from './item-tax.js';
 // May contain unused imports in some cases
 // @ts-ignore
 import type { Measurement } from './measurement.js';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { PaymentApplication } from './payment-application.js';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { TradeIn } from './trade-in.js';
 
 /**
  * Information about a single product within an order.
@@ -69,5 +75,10 @@ export interface OrderItem {
     'cancellation'?: ItemCancellation;
     'fulfillment'?: ItemFulfillment;
     'tax'?: ItemTax;
+    /**
+     * Items that the customer traded in toward the purchase of this order item. Only present for orders in the Amazon Autos program, where the list is empty if the customer didn\'t trade anything in. For orders outside of Amazon Autos, this property isn\'t returned.
+     */
+    'tradeIns'?: Array<TradeIn>;
+    'paymentApplication'?: PaymentApplication;
 }
 

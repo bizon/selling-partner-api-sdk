@@ -21,12 +21,12 @@ import type { Pagination } from './pagination.js';
 import type { TransportLabel } from './transport-label.js';
 
 /**
- * The request schema for the GetShipmentLabels operation.
+ * The request schema for the `GetShipmentLabels` operation.
  */
 export interface TransportationLabels {
     'pagination'?: Pagination;
     /**
-     * A list of one or more ShipmentLabels.
+     * A list of one or more shipment labels.
      */
     'transportLabels'?: Array<TransportLabel>;
 }

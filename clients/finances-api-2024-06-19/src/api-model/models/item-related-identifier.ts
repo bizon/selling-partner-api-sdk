@@ -33,6 +33,7 @@ export const ItemRelatedIdentifierItemRelatedIdentifierNameEnum = {
     CouponId: 'COUPON_ID',
     RemovalShipmentItemId: 'REMOVAL_SHIPMENT_ITEM_ID',
     TransactionId: 'TRANSACTION_ID',
+    InvoiceId: 'INVOICE_ID',
 } as const;
 
 export type ItemRelatedIdentifierItemRelatedIdentifierNameEnum = typeof ItemRelatedIdentifierItemRelatedIdentifierNameEnum[keyof typeof ItemRelatedIdentifierItemRelatedIdentifierNameEnum];

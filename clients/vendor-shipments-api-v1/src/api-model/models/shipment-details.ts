@@ -21,7 +21,7 @@ import type { Pagination } from './pagination.js';
 import type { Shipment } from './shipment.js';
 
 /**
- * The request schema for the GetShipmentDetails operation.
+ * The request schema for the `GetShipmentDetails` operation.
  */
 export interface ShipmentDetails {
     'pagination'?: Pagination;

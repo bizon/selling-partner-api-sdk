@@ -24,7 +24,7 @@ import type { Money } from './money.js';
 import type { RegulationReferences } from './regulation-references.js';
 
 /**
- * Item details for be provided for every item in shipment at either the item or carton or pallet level, whichever is appropriate.
+ * Item details to be provided for every item in shipment at either the item or carton or pallet level, whichever is appropriate.
  */
 export interface ItemDetails {
     /**

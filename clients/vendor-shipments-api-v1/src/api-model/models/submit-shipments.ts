@@ -18,7 +18,7 @@
 import type { Shipment } from './shipment.js';
 
 /**
- * The request schema for the SubmitShipments operation.
+ * The request schema for the `SubmitShipments` operation.
  */
 export interface SubmitShipments {
     /**

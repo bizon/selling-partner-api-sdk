@@ -39,6 +39,9 @@ import type { OrderPackage } from './order-package.js';
 import type { OrderPayment } from './order-payment.js';
 // May contain unused imports in some cases
 // @ts-ignore
+import type { OrderPreFulfillment } from './order-pre-fulfillment.js';
+// May contain unused imports in some cases
+// @ts-ignore
 import type { OrderProceeds } from './order-proceeds.js';
 // May contain unused imports in some cases
 // @ts-ignore
@@ -71,7 +74,7 @@ export interface Order {
      */
     'lastUpdatedTime': string;
     /**
-     * Special programs associated with this order that may affect fulfillment or customer experience.   **Possible values**: `AMAZON_BAZAAR`, `AMAZON_BUSINESS`, `AMAZON_EASY_SHIP`, `AMAZON_HAUL`, `DELIVERY_BY_AMAZON`, `FBM_SHIP_PLUS`, `INVOICE_BY_AMAZON`, `IN_STORE_PICK_UP`, `PREMIUM`, `PREORDER`, `PRIME`
+     * Special programs associated with this order that may affect fulfillment or customer experience.   **Possible values**: `AMAZON_BAZAAR`, `AMAZON_BUSINESS`, `AMAZON_EASY_SHIP`, `AMAZON_GLOBAL_STORE`, `AMAZON_HAUL`, `DELIVERY_BY_AMAZON`, `FBM_SHIP_PLUS`, `INVOICE_BY_AMAZON`, `IN_STORE_PICK_UP`, `PREMIUM`, `PREORDER`, `PRIME`
      */
     'programs'?: Array<string>;
     /**
@@ -85,6 +88,7 @@ export interface Order {
     'payment'?: OrderPayment;
     'tax'?: OrderTax;
     'fulfillment'?: OrderFulfillment;
+    'preFulfillment'?: OrderPreFulfillment;
     /**
      * The list of all order items included in this order.
      */

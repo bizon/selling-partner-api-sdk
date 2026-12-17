@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.2.6](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fapplication-management-api-2023-11-30%404.2.5...%40sp-api-sdk%2Fapplication-management-api-2023-11-30%404.2.6) (2026-12-17)
+
+**Note:** Version bump only for package @sp-api-sdk/application-management-api-2023-11-30
+
 ## [4.2.5](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fapplication-management-api-2023-11-30%404.2.4...%40sp-api-sdk%2Fapplication-management-api-2023-11-30%404.2.5) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/application-management-api-2023-11-30

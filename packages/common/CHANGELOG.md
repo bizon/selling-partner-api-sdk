@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.0.7](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fcommon%404.0.6...%40sp-api-sdk%2Fcommon%404.0.7) (2026-12-17)
+
+**Note:** Version bump only for package @sp-api-sdk/common
+
 ## [4.0.6](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fcommon%404.0.5...%40sp-api-sdk%2Fcommon%404.0.6) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/common

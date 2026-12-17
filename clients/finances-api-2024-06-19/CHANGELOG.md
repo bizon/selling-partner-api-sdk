@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.4.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Ffinances-api-2024-06-19%404.3.5...%40sp-api-sdk%2Ffinances-api-2024-06-19%404.4.0) (2026-12-17)
+
+### Features
+
+* **clients:** update models as of 2026-11-19 ([#1952](https://github.com/bizon/selling-partner-api-sdk/issues/1952)) ([fc508b2](https://github.com/bizon/selling-partner-api-sdk/commit/fc508b216b9e18990a26e33dc1870b7ce9371a7f))
+* **clients:** update models as of 2026-12-17 ([#1976](https://github.com/bizon/selling-partner-api-sdk/issues/1976)) ([3bc4843](https://github.com/bizon/selling-partner-api-sdk/commit/3bc484319d707e3fe7390f8635cd313fe5b6a60a))
+
 ## [4.3.5](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Ffinances-api-2024-06-19%404.3.4...%40sp-api-sdk%2Ffinances-api-2024-06-19%404.3.5) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/finances-api-2024-06-19

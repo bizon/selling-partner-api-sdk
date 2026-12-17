@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.4.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fschemas%403.3.0...%40sp-api-sdk%2Fschemas%403.4.0) (2026-12-17)
+
+### Features
+
+* **schemas:** update schemas as of 2026-10-15 ([#1922](https://github.com/bizon/selling-partner-api-sdk/issues/1922)) ([acf77d2](https://github.com/bizon/selling-partner-api-sdk/commit/acf77d2af280382fd4d3ea1975b2b9f8f4faf422))
+* **schemas:** update schemas as of 2026-10-29 ([#1931](https://github.com/bizon/selling-partner-api-sdk/issues/1931)) ([ae234cb](https://github.com/bizon/selling-partner-api-sdk/commit/ae234cbb735885abe359bcfae9762e1b94211df2))
+* **schemas:** update schemas as of 2026-12-15 ([#1974](https://github.com/bizon/selling-partner-api-sdk/issues/1974)) ([14f54c1](https://github.com/bizon/selling-partner-api-sdk/commit/14f54c19ea90ee0dc00961e070ae46e3e451f477))
+* **schemas:** update schemas as of 2026-12-17 ([#1975](https://github.com/bizon/selling-partner-api-sdk/issues/1975)) ([060d2fb](https://github.com/bizon/selling-partner-api-sdk/commit/060d2fbcd190d34b88839083f60278f9f4f59ad2))
+
 ## [3.3.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fschemas%403.2.1...%40sp-api-sdk%2Fschemas%403.3.0) (2026-10-08)
 
 ### Features

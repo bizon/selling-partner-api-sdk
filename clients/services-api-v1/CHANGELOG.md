@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.3.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fservices-api-v1%405.2.7...%40sp-api-sdk%2Fservices-api-v1%405.3.0) (2026-12-17)
+
+### Features
+
+* **clients:** update models as of 2026-10-30 ([#1929](https://github.com/bizon/selling-partner-api-sdk/issues/1929)) ([aa574d1](https://github.com/bizon/selling-partner-api-sdk/commit/aa574d1d534ed8c377d91de2bedd9796abf652ea))
+
 ## [5.2.7](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fservices-api-v1%405.2.6...%40sp-api-sdk%2Fservices-api-v1%405.2.7) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/services-api-v1

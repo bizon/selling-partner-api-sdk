@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.30.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fgenerator%400.29.0...%40sp-api-sdk%2Fgenerator%400.30.0) (2026-12-17)
+
+### Features
+
+* **clients:** update models as of 2026-10-30 ([#1929](https://github.com/bizon/selling-partner-api-sdk/issues/1929)) ([aa574d1](https://github.com/bizon/selling-partner-api-sdk/commit/aa574d1d534ed8c377d91de2bedd9796abf652ea))
+* **clients:** update models as of 2026-11-19 ([#1952](https://github.com/bizon/selling-partner-api-sdk/issues/1952)) ([fc508b2](https://github.com/bizon/selling-partner-api-sdk/commit/fc508b216b9e18990a26e33dc1870b7ce9371a7f))
+* **clients:** update models as of 2026-12-17 ([#1976](https://github.com/bizon/selling-partner-api-sdk/issues/1976)) ([3bc4843](https://github.com/bizon/selling-partner-api-sdk/commit/3bc484319d707e3fe7390f8635cd313fe5b6a60a))
+* **schemas:** update schemas as of 2026-10-15 ([#1922](https://github.com/bizon/selling-partner-api-sdk/issues/1922)) ([acf77d2](https://github.com/bizon/selling-partner-api-sdk/commit/acf77d2af280382fd4d3ea1975b2b9f8f4faf422))
+* **schemas:** update schemas as of 2026-10-29 ([#1931](https://github.com/bizon/selling-partner-api-sdk/issues/1931)) ([ae234cb](https://github.com/bizon/selling-partner-api-sdk/commit/ae234cbb735885abe359bcfae9762e1b94211df2))
+* **schemas:** update schemas as of 2026-12-15 ([#1974](https://github.com/bizon/selling-partner-api-sdk/issues/1974)) ([14f54c1](https://github.com/bizon/selling-partner-api-sdk/commit/14f54c19ea90ee0dc00961e070ae46e3e451f477))
+* **schemas:** update schemas as of 2026-12-17 ([#1975](https://github.com/bizon/selling-partner-api-sdk/issues/1975)) ([060d2fb](https://github.com/bizon/selling-partner-api-sdk/commit/060d2fbcd190d34b88839083f60278f9f4f59ad2))
+
 ## [0.29.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fgenerator%400.28.0...%40sp-api-sdk%2Fgenerator%400.29.0) (2026-10-14)
 
 ### Features

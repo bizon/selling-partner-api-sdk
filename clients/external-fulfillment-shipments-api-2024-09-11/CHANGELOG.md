@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.4.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fexternal-fulfillment-shipments-api-2024-09-11%402.3.0...%40sp-api-sdk%2Fexternal-fulfillment-shipments-api-2024-09-11%402.4.0) (2026-12-17)
+
+### Features
+
+* **clients:** update models as of 2026-10-30 ([#1929](https://github.com/bizon/selling-partner-api-sdk/issues/1929)) ([aa574d1](https://github.com/bizon/selling-partner-api-sdk/commit/aa574d1d534ed8c377d91de2bedd9796abf652ea))
+
 ## [2.3.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fexternal-fulfillment-shipments-api-2024-09-11%402.2.1...%40sp-api-sdk%2Fexternal-fulfillment-shipments-api-2024-09-11%402.3.0) (2026-10-14)
 
 ### Features

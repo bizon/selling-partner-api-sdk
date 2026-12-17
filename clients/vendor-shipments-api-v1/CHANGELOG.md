@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [6.2.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fvendor-shipments-api-v1%406.1.7...%40sp-api-sdk%2Fvendor-shipments-api-v1%406.2.0) (2026-12-17)
+
+### Features
+
+* **clients:** update models as of 2026-12-17 ([#1976](https://github.com/bizon/selling-partner-api-sdk/issues/1976)) ([3bc4843](https://github.com/bizon/selling-partner-api-sdk/commit/3bc484319d707e3fe7390f8635cd313fe5b6a60a))
+
 ## [6.1.7](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fvendor-shipments-api-v1%406.1.6...%40sp-api-sdk%2Fvendor-shipments-api-v1%406.1.7) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/vendor-shipments-api-v1

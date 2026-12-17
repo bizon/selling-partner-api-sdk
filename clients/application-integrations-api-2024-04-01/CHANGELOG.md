@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [4.1.8](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fapplication-integrations-api-2024-04-01%404.1.7...%40sp-api-sdk%2Fapplication-integrations-api-2024-04-01%404.1.8) (2026-12-17)
+
+**Note:** Version bump only for package @sp-api-sdk/application-integrations-api-2024-04-01
+
 ## [4.1.7](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fapplication-integrations-api-2024-04-01%404.1.6...%40sp-api-sdk%2Fapplication-integrations-api-2024-04-01%404.1.7) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/application-integrations-api-2024-04-01

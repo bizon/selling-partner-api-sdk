@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.3.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Ffulfillment-outbound-api-2020-07-01%405.2.3...%40sp-api-sdk%2Ffulfillment-outbound-api-2020-07-01%405.3.0) (2026-12-17)
+
+### Features
+
+* **clients:** update models as of 2026-12-17 ([#1976](https://github.com/bizon/selling-partner-api-sdk/issues/1976)) ([3bc4843](https://github.com/bizon/selling-partner-api-sdk/commit/3bc484319d707e3fe7390f8635cd313fe5b6a60a))
+
 ## [5.2.3](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Ffulfillment-outbound-api-2020-07-01%405.2.2...%40sp-api-sdk%2Ffulfillment-outbound-api-2020-07-01%405.2.3) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/fulfillment-outbound-api-2020-07-01

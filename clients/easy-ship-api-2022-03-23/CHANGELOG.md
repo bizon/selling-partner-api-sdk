@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.1.8](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Feasy-ship-api-2022-03-23%405.1.7...%40sp-api-sdk%2Feasy-ship-api-2022-03-23%405.1.8) (2026-12-17)
+
+**Note:** Version bump only for package @sp-api-sdk/easy-ship-api-2022-03-23
+
 ## [5.1.7](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Feasy-ship-api-2022-03-23%405.1.6...%40sp-api-sdk%2Feasy-ship-api-2022-03-23%405.1.7) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/easy-ship-api-2022-03-23

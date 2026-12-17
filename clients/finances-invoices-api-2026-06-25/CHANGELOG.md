@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.1.6](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Ffinances-invoices-api-2026-06-25%401.1.5...%40sp-api-sdk%2Ffinances-invoices-api-2026-06-25%401.1.6) (2026-12-17)
+
+**Note:** Version bump only for package @sp-api-sdk/finances-invoices-api-2026-06-25
+
 ## [1.1.5](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Ffinances-invoices-api-2026-06-25%401.1.4...%40sp-api-sdk%2Ffinances-invoices-api-2026-06-25%401.1.5) (2026-10-08)
 
 **Note:** Version bump only for package @sp-api-sdk/finances-invoices-api-2026-06-25

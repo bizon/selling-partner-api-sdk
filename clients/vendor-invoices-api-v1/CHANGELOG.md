@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.2.1](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fvendor-invoices-api-v1%405.2.0...%40sp-api-sdk%2Fvendor-invoices-api-v1%405.2.1) (2026-12-17)
+
+**Note:** Version bump only for package @sp-api-sdk/vendor-invoices-api-v1
+
 ## [5.2.0](https://github.com/bizon/selling-partner-api-sdk/compare/%40sp-api-sdk%2Fvendor-invoices-api-v1%405.1.6...%40sp-api-sdk%2Fvendor-invoices-api-v1%405.2.0) (2026-10-08)
 
 ### Features

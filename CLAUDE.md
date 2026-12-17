@@ -1,12 +1,12 @@
 # CLAUDE.md
 
-> **Maintenance rule**: when editing this file, ensure every rule is unambiguous, non-redundant, and non-contradictory. Keep sections focused — each rule belongs in exactly one place. Remove or merge anything that overlaps. The goal is a single source of truth that leaves zero room for interpretation.
+> **Maintenance rule**: when editing this file, ensure every rule is unambiguous, non-redundant, and non-contradictory. Keep sections focused – each rule belongs in exactly one place. Remove or merge anything that overlaps. The goal is a single source of truth that leaves zero room for interpretation.
 
 ## Project overview
 
 Modularized TypeScript SDK for Amazon Selling Partner API. Monorepo managed with pnpm workspaces, Turbo, and Lerna-lite (independent versioning). Publishes 63+ API client packages to npm under the `@sp-api-sdk/` scope, plus 3 core packages (`auth`, `common`, `schemas`).
 
-Most code in `clients/` and `packages/schemas/src/` is **auto-generated** — do not edit manually.
+Most code in `clients/` and `packages/schemas/src/` is **auto-generated** – do not edit manually.
 
 ## Checks (run after every change)
 
@@ -33,9 +33,9 @@ pnpm test         # tests (Jest with SWC)
 ```text
 clients/                    # 63 auto-generated API client packages (DO NOT EDIT)
 packages/
-  auth/                     # @sp-api-sdk/auth — LWA OAuth authentication
-  common/                   # @sp-api-sdk/common — Axios factory, regions, rate limiting, errors
-  schemas/                  # @sp-api-sdk/schemas — JSON schemas + TS types (auto-generated src/)
+  auth/                     # @sp-api-sdk/auth – LWA OAuth authentication
+  common/                   # @sp-api-sdk/common – Axios factory, regions, rate limiting, errors
+  schemas/                  # @sp-api-sdk/schemas – JSON schemas + TS types (auto-generated src/)
 internal/
   jest/                     # Shared Jest config (private)
   typescript-config/        # Shared TypeScript config (private)
@@ -50,7 +50,7 @@ codegen/                    # Code generation tooling (private, not published)
 
 | Path                         | Generated? | Notes                                 |
 | ---------------------------- | ---------- | ------------------------------------- |
-| `clients/*/src/api-model/`   | Yes        | OpenAPI Generator output — never edit |
+| `clients/*/src/api-model/`   | Yes        | OpenAPI Generator output – never edit |
 | `clients/*/src/client.ts`    | Yes        | Mustache template output              |
 | `clients/*/src/index.ts`     | Yes        | Mustache template output              |
 | `clients/*/package.json`     | Yes        | Mustache template output              |
@@ -86,14 +86,14 @@ pnpm codegen schemas      # generate schemas only
 
 ## Code patterns
 
-- **Dual output**: all packages are built with [`tsdown`](https://tsdown.dev/) and emit ESM (`dist/index.js`) + CJS (`dist/index.cjs`) with type declarations (`dist/index.d.ts` and `dist/index.d.cts`) — shared tsdown config lives in `internal/typescript-config/tsdown.config.ts` and is re-exported by each package's `tsdown.config.ts`
+- **Dual output**: all packages are built with [`tsdown`](https://tsdown.dev/) and emit ESM (`dist/index.js`) + CJS (`dist/index.cjs`) with type declarations (`dist/index.d.ts` and `dist/index.d.cts`) – shared tsdown config lives in `internal/typescript-config/tsdown.config.ts` and is re-exported by each package's `tsdown.config.ts`
 - **Package runner**: use `pnpx` instead of `npx`
 - **Node version**: 26 (see `.node-version`)
 - **TypeScript configs**: shared via `@sp-api-sdk/typescript-config` in `internal/typescript-config/`
 - **Jest configs**: shared via `@sp-api-sdk/jest` in `internal/jest/`
 - **Client pattern**: each client exports a class extending the generated API class, wrapping `createAxiosInstance()` from `@sp-api-sdk/common` with per-endpoint rate limits
 - **Rate limits**: extracted from OpenAPI operation descriptions during codegen, embedded as `RateLimit[]` in each client's `client.ts`
-- **Grantless APIs**: `notifications-api-v1` uses scope-based auth instead of refresh tokens — handled in codegen via `GRANTLESS_APIS` constant
+- **Grantless APIs**: `notifications-api-v1` uses scope-based auth instead of refresh tokens – handled in codegen via `GRANTLESS_APIS` constant
 - **Error types**: `SellingPartnerApiAuthError` (auth failures) and `SellingPartnerApiError` (API failures) both extend `AxiosError`
 
 ## Architecture
@@ -122,13 +122,13 @@ pnpm codegen schemas      # generate schemas only
 - **Tests** (`tests.yml`): lint + type check + Jest on every PR and push to master
 - **Codegen** (`codegen.yml`): runs twice daily, creates PRs on `codegen/update-models` and `codegen/update-schemas` branches
 - **OpenAPI Generator** (`openapi-generator.yml`): runs daily, creates a PR on `codegen/update-generator` when a new generator is released
-- **Release** (`release.yml`): manual workflow dispatch — runs `lerna publish` with conventional commits
-- **Documentation** (`docs.yml`): manual workflow dispatch, or automatically after a successful release — builds TypeDoc and deploys it to GitHub Pages via the official Pages actions
+- **Release** (`release.yml`): manual workflow dispatch – runs `lerna publish` with conventional commits
+- **Documentation** (`docs.yml`): manual workflow dispatch, or automatically after a successful release – builds TypeDoc and deploys it to GitHub Pages via the official Pages actions
 - **PR validation** (`pr.yml`): enforces semantic PR titles
 
 ## Documentation
 
 - Keep `README.md` files in sync with the codebase
-- Client READMEs are generated — to change them, edit `codegen/templates/README.md.mustache`
-- The client list in `README.md` and the schema list in `packages/schemas/README.md` are rewritten by codegen between their `<!-- codegen:clients:… -->` / `<!-- codegen:schemas:… -->` markers — never edit them by hand, and keep the markers in place
-- TypeDoc is generated and deployed to GitHub Pages by the `Documentation` workflow — after each release, or on manual dispatch
+- Client READMEs are generated – to change them, edit `codegen/templates/README.md.mustache`
+- The client list in `README.md` and the schema list in `packages/schemas/README.md` are rewritten by codegen between their `<!-- codegen:clients:… -->` / `<!-- codegen:schemas:… -->` markers – never edit them by hand, and keep the markers in place
+- TypeDoc is generated and deployed to GitHub Pages by the `Documentation` workflow – after each release, or on manual dispatch

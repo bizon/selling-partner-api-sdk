@@ -19,16 +19,24 @@
  */
 export interface AmazonPayContext {
     /**
-     * The name of the store that is related to the transaction.
+     * **Deprecated.** Not returned. Use `sellerStoreName`. The name of the store that is related to the transaction.
      */
     'storeName'?: string;
     /**
-     * The order type of the transaction.
+     * **Deprecated.** Not returned. The order type of the transaction.
      */
     'orderType'?: string;
     /**
-     * The channel of the transaction. For example: `MFN`.
+     * The sales channel for the transaction.
      */
     'channel'?: string;
+    /**
+     * The seller\'s store name where the payment event occurred.
+     */
+    'sellerStoreName'?: string;
+    /**
+     * The Amazon-defined identifier of the solution provider.
+     */
+    'providerId'?: string;
 }
 

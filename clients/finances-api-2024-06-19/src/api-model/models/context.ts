@@ -15,6 +15,9 @@
 
 // May contain unused imports in some cases
 // @ts-ignore
+import type { AdjustmentContext } from './adjustment-context.js';
+// May contain unused imports in some cases
+// @ts-ignore
 import type { AmazonPayContext } from './amazon-pay-context.js';
 // May contain unused imports in some cases
 // @ts-ignore
@@ -27,10 +30,22 @@ import type { ContextAllOf } from './context-all-of.js';
 import type { DeferredContext } from './deferred-context.js';
 // May contain unused imports in some cases
 // @ts-ignore
+import type { OrderContext } from './order-context.js';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { Payment } from './payment.js';
+// May contain unused imports in some cases
+// @ts-ignore
 import type { PaymentsContext } from './payments-context.js';
 // May contain unused imports in some cases
 // @ts-ignore
 import type { ProductContext } from './product-context.js';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { Promotion } from './promotion.js';
+// May contain unused imports in some cases
+// @ts-ignore
+import type { PromotionContext } from './promotion-context.js';
 // May contain unused imports in some cases
 // @ts-ignore
 import type { TimeRangeContext } from './time-range-context.js';
@@ -39,6 +54,6 @@ import type { TimeRangeContext } from './time-range-context.js';
  * @type Context
  * Additional information about the item.
  */
-export type Context = AmazonPayContext & BusinessContext & ContextAllOf & DeferredContext & PaymentsContext & ProductContext & TimeRangeContext;
+export type Context = AdjustmentContext & AmazonPayContext & BusinessContext & ContextAllOf & DeferredContext & OrderContext & PaymentsContext & ProductContext & PromotionContext & TimeRangeContext;
 
 

@@ -13,26 +13,33 @@
  */
 
 
+// May contain unused imports in some cases
+// @ts-ignore
+import type { Payment } from './payment.js';
 
 /**
  * Additional information related to payments-related transactions.
  */
 export interface PaymentsContext {
     /**
-     * The type of payment.
+     * **Deprecated.** Not returned. The type of payment.
      */
     'paymentType'?: string;
     /**
-     * The method of payment.
+     * **Deprecated.** Not returned. Use `payments[].paymentMethod`. The method of payment.
      */
     'paymentMethod'?: string;
     /**
-     * The reference number of the payment.
+     * **Deprecated.** Not returned. The reference number of the payment.
      */
     'paymentReference'?: string;
     /**
      * A date in [ISO 8601](https://developer-docs.amazon.com/sp-api/docs/iso-8601) date-time format.
      */
     'paymentDate'?: string;
+    /**
+     * The payment instruments that were charged for the transaction. There is one entry per instrument.
+     */
+    'payments'?: Array<Payment>;
 }
 

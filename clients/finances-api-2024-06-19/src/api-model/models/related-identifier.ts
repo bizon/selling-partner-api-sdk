@@ -39,8 +39,6 @@ export const RelatedIdentifierRelatedIdentifierNameEnum = {
     DeferredTransactionId: 'DEFERRED_TRANSACTION_ID',
     ReleaseTransactionId: 'RELEASE_TRANSACTION_ID',
     SettlementId: 'SETTLEMENT_ID',
-    AdjustmentEventId: 'ADJUSTMENT_EVENT_ID',
-    SellerRemovalOrderId: 'SELLER_REMOVAL_ORDER_ID',
 } as const;
 
 export type RelatedIdentifierRelatedIdentifierNameEnum = typeof RelatedIdentifierRelatedIdentifierNameEnum[keyof typeof RelatedIdentifierRelatedIdentifierNameEnum];

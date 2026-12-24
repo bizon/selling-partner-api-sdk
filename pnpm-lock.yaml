@@ -1167,8 +1167,8 @@ importers:
         specifier: ^2.44.1
         version: 2.44.1(debug@4.4.3(supports-color@10.2.2))(supports-color@10.2.2)
       camelcase:
-        specifier: ^10.0.0
-        version: 10.0.0
+        specifier: ^10.0.1
+        version: 10.0.1
       chalk:
         specifier: ^6.0.1
         version: 6.0.1
@@ -3247,8 +3247,8 @@ packages:
     resolution: {integrity: sha512-P8BjAsXvZS+VIDUI11hHCQEv74YT67YUi5JJFNWIqL235sBmjX4+qx9Muvls5ivyNENctx46xQLQ3aTuE7ssaQ==}
     engines: {node: '>=6'}
 
-  camelcase@10.0.0:
-    resolution: {integrity: sha512-p1wew5BGDCONz/5R+xHF6ByqXQM2V+5r4e+FdlFUeROawuMPimdDOFLw5k2QSqp1rm5h2QAglToqJyvnsl3ArQ==}
+  camelcase@10.0.1:
+    resolution: {integrity: sha512-r31wxbKfTXB6P6tNU/Pi95jt4w7uNFuL6HdOu8irqMgkFwbTikKMAyM3TNjEU2rTW5pMMSUuD5qFiyy7Ij+mSg==}
     engines: {node: '>=22'}
 
   camelcase@5.3.1:
@@ -8258,7 +8258,7 @@ snapshots:
 
   callsites@3.1.0: {}
 
-  camelcase@10.0.0: {}
+  camelcase@10.0.1: {}
 
   camelcase@5.3.1: {}
 
